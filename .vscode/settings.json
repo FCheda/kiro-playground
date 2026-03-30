@@ -1,0 +1,21 @@
+{
+  "kiroAgent.configureMCP": "Disabled",
+  "python.defaultInterpreterPath": "C:/Users/franc/Anaconda3/envs/kiro-playground/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.condaPath": "C:/Users/franc/Anaconda3/Scripts/conda.exe",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "conda activate kiro-playground"
+      ]
+    }
+  },
+  "terminal.integrated.env.windows": {
+    "CONDA_DEFAULT_ENV": "kiro-playground",
+    "PATH": "C:/Users/franc/Anaconda3/envs/kiro-playground;C:/Users/franc/Anaconda3/envs/kiro-playground/Scripts;C:/Users/franc/Anaconda3/envs/kiro-playground/Library/bin;${env:PATH}"
+  }
+}
