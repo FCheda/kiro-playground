@@ -198,6 +198,16 @@ data/*.sqlite3
 !data/files/.gitkeep
 !data/chroma/.gitkeep
 
+# Frontend dependencies
+frontend/node_modules/
+
+# Frontend build output and cache
+frontend/dist/
+frontend/.vite/
+
+# Backend data directory (in case it gets recreated)
+backend/data/
+
 # PyPI configuration file
 .pypirc
 
